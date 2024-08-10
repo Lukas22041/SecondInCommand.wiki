@@ -7,7 +7,9 @@ New aptitudes can be made to spawn on comm-links and spawn on cryopods.
 They can be also be made to spawn on NPC fleets, or even made exclusive to them.  
 
 The integration can be done while keeping the mod entirely as an optional-dependency.  
-This guide is written with the assumption of the reader knowing the basics of starsector modding.
+This guide is written with the assumption of the reader knowing the basics of starsector modding.  
+
+If you have any questions, ask them on my [Discord](https://discord.gg/wgDCgS7PF3).  
 
 ## Code Documentation
 
@@ -52,6 +54,8 @@ The entry has to be under ``posts`` in the file, and the general format is like 
 - "executive_officer_**AptitudeIDHere**": {"name":"Executive Officer (**AptitudeNameHere**)"}, 
 
 ### Plugin
+
+
 
 ## Adding a new Skill
 
