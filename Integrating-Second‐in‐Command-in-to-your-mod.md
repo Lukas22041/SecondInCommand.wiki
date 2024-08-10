@@ -179,7 +179,7 @@ SCData data = SCUtils.getPlayerData();
 
 data.addOfficerToFleet(execOfficer); //Adds the officer to the fleet.
 data.setOfficerInEmptySlotIfAvailable(execOfficer); //Automaticly sets them in an empty slot if one is available.
-```java
+```
 
 ## Debug
 You can press F3 in the campaign to open the Lunalib debug options. Under the snippet tab you can find in cheats for spawning in officers and giving them XP.
