@@ -6,7 +6,7 @@ Second-in-Commands configuration allows for the addition of new aptitudes and sk
 New aptitudes can be made to spawn on comm-links and spawn on cryopods.  
 They can be also be made to spawn on NPC fleets, or even made exclusive to them.  
 
-The integration can be done while keeping the mod entirely as an optional-dependency.
+The integration can be done while keeping the mod entirely as an optional-dependency.  
 This guide is written with the assumption of the reader knowing the basics of starsector modding.
 
 ## Code Documentation
