@@ -154,5 +154,14 @@ public class ExampleSkill extends SCBaseSkillPlugin {
 ## Adding Unique Officers
 
 If you want to create an aptitude that is only available through a unique officer, you have to follow a few steps.  
+
 First off, you want to give the aptitude a ``spawnWeight`` of ``0`` in the ``SCAptitudes.csv``.  
-In the aptitudes plugin, you also want to return a ``0`` out of the ``getNPCFleetSpawnWeight`` method.  
+In the aptitudes plugin, you also want to return a ``0f`` out of the ``getNPCFleetSpawnWeight`` method.  
+Doing so prevents officers with this aptitude from generating normally.
+
+Next up, you want to create the officer and add it to the fleet.
+If you want to keep this mod as an optional dependency, make sure to only do this in a class that is only executed if the mod is loaded. 
+You can this code for checking it: ``Global.getSettings().getModManager().isModEnabled("second_in_command");``
+
+
+
