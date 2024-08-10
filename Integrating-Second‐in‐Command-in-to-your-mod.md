@@ -10,7 +10,7 @@ They can be also be made to spawn on NPC fleets, or even made exclusive to them.
 
 New aptitudes should try to stay within the same design concept as the base mod when possible.  
 - Aptitudes should generaly have around 10 skills, at most 11.  
-- Aptitudes tend to to be more fun and versatile if they focus on more than 1 concept, but single concept aptitudes are fine aswell.
+- Aptitudes tend to to be more fun and versatile if they focus on more than 1 concept, but single concept aptitudes are fine.
 - Aptitudes should avoid being useful for stacking the same stat, use incompatibility if it overlaps with an existing one.
 - Logistical aptitudes should be in the ``Logistical`` Category
 
