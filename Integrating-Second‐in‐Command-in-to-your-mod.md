@@ -26,6 +26,8 @@ New aptitudes should try to stay within the same design concept as the base mod 
 
 ## Adding a new Aptitude
 
+### CSV
+
 Adding your own aptitudes requires a new file called ``SCAptitudes.csv`` under ``data/config/secondInCommand/``.  
 I recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCAptitudes.csv)
 
@@ -39,7 +41,17 @@ The CSV has different fields you need to fill out, those are:
 - **color**: The color used for the aptitude name, skill icon borders and a few other elements.
 - **tags**: Field for specific string-based tags, comma seperated.
   - **startingOption**: Makes the aptitude appear in the unique bar event at the start of the game.
+- **plugin**: The path towards a class that extends from ``SCBaseAptitudePlugin``
 
+### Default Ranks
+
+Every aptitude requires an entry in ``default_ranks.json`` in ``data/world/config/factions``.  
+Once again you can use the file from the [mod itself as a template](https://github.com/Lukas22041/SecondInCommand/blob/main/data/world/factions/default_ranks.json), asuming you dont already have it in your mod.
+
+The entry has to be under ``posts`` in the file, and the general format is like this:  
+- "executive_officer_**AptitudeIDHere**": {"name":"Executive Officer (**AptitudeNameHere**)"}, 
+
+### Plugin
 
 ## Adding a new Skill
 
