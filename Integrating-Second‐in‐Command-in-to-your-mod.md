@@ -161,7 +161,7 @@ Doing so prevents officers with this aptitude from generating normally.
 
 Next up, you want to create the officer and add it to the fleet.
 If you want to keep this mod as an optional dependency, make sure to only do this in a class that is only executed if the mod is loaded. 
-You can this code for checking it: ``Global.getSettings().getModManager().isModEnabled("second_in_command");``
+You can use this code for checking it: ``Global.getSettings().getModManager().isModEnabled("second_in_command");``
 
 The code below now shows how you can add the officer to a fleet.
 
