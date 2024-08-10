@@ -104,7 +104,16 @@ Below you can find the most basic implementation of an aptitude you could make.
 }
 ```
 
+With all three of those done, the aptitude itself should be working. 
+Make sure to replace the skill ids are you finish them. 
 
 ## Adding a new Skill
+
+### CSV
+
+Adding your own aptitudes requires a new file called ``SCSkills.csv`` under ``data/config/secondInCommand/``.  
+Again i recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCSkills.csv)
+
+### Plugin
 
 ## Adding Unique Officers
