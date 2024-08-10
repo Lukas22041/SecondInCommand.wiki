@@ -25,6 +25,8 @@ New aptitudes should try to stay within the same design concept as the base mod 
 
 ## Adding a new Aptitude
 
+Adding your own aptitudes requires a new file called ``SCAptitudes.csv`` under ``data/config/secondInCommand/``.  
+I recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCAptitudes.csv)
 
 
 ## Adding a new Skill
