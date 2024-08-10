@@ -35,10 +35,10 @@ Adding your own aptitudes requires a new file called ``SCAptitudes.csv`` under `
 I recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCAptitudes.csv)
 
 The CSV has different fields you need to fill out, those are:  
-- **id**: The unique ID of the aptitude
-- **name**: The display name of the aptitude
+- **id**: The unique ID of the aptitude.
+- **name**: The display name of the aptitude.
 - **categories:** The categories an aptitude is part of, used for incompatibilities.
-  - Categories can be added through ``SCCategories.csv`` 
+  - Categories can be added through ``SCCategories.csv``. 
   - As they are largely self explanatory, they are not explained here. 
 - **spawnWeight**: Chance for this aptitude to spawn officers in cryopods and comm directory.
 - **color**: The color used for the aptitude name, skill icon borders and a few other elements.
@@ -112,7 +112,14 @@ Make sure to replace the skill ids are you finish them.
 ### CSV
 
 Adding your own aptitudes requires a new file called ``SCSkills.csv`` under ``data/config/secondInCommand/``.  
-Again i recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCSkills.csv)
+As with aptitudes i recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCSkills.csv)
+
+The CSV has different fields you need to fill out, those are:  
+- **id**: The unique ID of the aptitude.
+- **name**: The display name of the aptitude.
+- **iconPath**: The path to the icon to be displayed.
+- **npcSpawnWeight**: Chance for the fleet to be added on NPCs, can be overwriten in the plugin.
+- **plugin**: The path towards a class that extends from ``SCBaseSkillPlugin``
 
 ### Plugin
 
