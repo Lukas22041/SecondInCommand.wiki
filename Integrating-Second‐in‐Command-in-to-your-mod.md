@@ -6,6 +6,11 @@ Second-in-Commands configuration allows for the addition of new aptitudes and sk
 New aptitudes can be made to spawn on comm-links and spawn on cryopods.  
 They can be also be made to spawn on NPC fleets, or even made exclusive to them.  
 
+## Code Documentation
+
+New Content for SiC is mostly made with the help of the [SCBaseAptitudePlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseAptitudePlugin.java) and [SCBaseSkillPlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseSkillPlugin.java) classes.  
+I recommend opening both of those links, as most methods of their classes have atleast some documentation there. 
+
 ## Design
 
 New aptitudes should try to stay within the same design concept as the base mod when possible.  
@@ -14,12 +19,12 @@ New aptitudes should try to stay within the same design concept as the base mod 
 - Aptitudes should avoid being useful for stacking the same stat, use incompatibility if it overlaps with an existing one.
 - Logistical aptitudes should be in the ``Logistical`` Category
 
-## Method Documentation
 
-New Content for SiC is mostly made with the help of the [SCBaseAptitudePlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseAptitudePlugin.java) and [SCBaseSkillPlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseSkillPlugin.java) classes.  
-I recommend opening both of those links, as most methods of their classes have atleast some documentation there. 
 
 ## Adding a new Aptitude
 
 
-## Adding Unique Officers to the fleet
+
+## Adding a new Skill
+
+## Adding Unique Officers
