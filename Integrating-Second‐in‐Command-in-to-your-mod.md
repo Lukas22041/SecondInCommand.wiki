@@ -95,11 +95,15 @@ public class ExampleAptitude extends SCBaseAptitudePlugin {
 
     }
 
+    //Chance for the aptitude to appear on NPC fleets.
+    //Lower value is rarer, higher is more common.
+    //Should be around 1 on average
     @Override
     public Float getNPCFleetSpawnWeight(SCData data, CampaignFleetAPI fleet) {
         return 1f;
     }
 }
+
 ```
 
 
