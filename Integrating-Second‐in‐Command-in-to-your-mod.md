@@ -28,6 +28,17 @@ New aptitudes should try to stay within the same design concept as the base mod 
 Adding your own aptitudes requires a new file called ``SCAptitudes.csv`` under ``data/config/secondInCommand/``.  
 I recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCAptitudes.csv)
 
+The CSV has different fields you need to fill out, those are:  
+- **id**: The unique ID of the aptitude
+- **name**: The display name of the aptitude
+- **categories:** The categories an aptitude is part of, used for incompatibilities.
+  - Categories can be added through ``SCCategories.csv`` 
+  - As they are largely self explanatory, they are not explained here. 
+- **spawnWeight**: Chance for this aptitude to spawn officers in cryopods and comm directory.
+- **color**: The color used for the aptitude name, skill icon borders and a few other elements.
+- **tags**: Field for specific string-based tags, comma seperated.
+  - **startingOption**: Makes the aptitude appear in the unique bar event at the start of the game.
+
 
 ## Adding a new Skill
 
