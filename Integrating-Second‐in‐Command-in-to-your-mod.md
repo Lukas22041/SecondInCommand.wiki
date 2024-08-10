@@ -59,8 +59,6 @@ For the plugin you require a class that **extends** the [SCBaseAptitudePlugin](h
 Below you can find the most basic implementation of an aptitude you could make. 
 
 ```java
-public class ExampleAptitude extends SCBaseAptitudePlugin {
-
     //The ID of the skill that is always active
     @Override
     public String getOriginSkillId() {
@@ -97,13 +95,12 @@ public class ExampleAptitude extends SCBaseAptitudePlugin {
 
     //Chance for the aptitude to appear on NPC fleets.
     //Lower value is rarer, higher is more common.
-    //Should be around 1 on average
+    //Should be around 1 on average.
     @Override
     public Float getNPCFleetSpawnWeight(SCData data, CampaignFleetAPI fleet) {
         return 1f;
     }
 }
-
 ```
 
 
