@@ -29,7 +29,7 @@ New aptitudes should try to stay within the same design concept as the base mod 
 
 ## Adding a new Aptitude
 
-### CSV
+### Aptitudes CSV
 
 Adding your own aptitudes requires a new file called ``SCAptitudes.csv`` under ``data/config/secondInCommand/``.  
 I recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCAptitudes.csv)
@@ -54,7 +54,7 @@ Once again you can use the file from the [mod itself as a template](https://gith
 The entry has to be under ``posts`` in the file, and the general format is like this:  
 - "executive_officer_**AptitudeIDHere**": {"name":"Executive Officer (**AptitudeNameHere**)"}, 
 
-### Plugin
+### Aptitude Plugin
 
 For the plugin you require a class that **extends** the [SCBaseAptitudePlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseAptitudePlugin.java) class.  
 Below you can find the most basic implementation of an aptitude you could make. 
@@ -109,7 +109,7 @@ Make sure to replace the skill ids are you finish them.
 
 ## Adding a new Skill
 
-### CSV
+### Skills CSV
 
 Adding your own aptitudes requires a new file called ``SCSkills.csv`` under ``data/config/secondInCommand/``.  
 As with aptitudes i recommend downloading the mods own file, removing its content and using it as a template: [[Link]](https://github.com/Lukas22041/SecondInCommand/blob/main/data/config/secondInCommand/SCSkills.csv)
@@ -121,7 +121,7 @@ The CSV has different fields you need to fill out, those are:
 - **npcSpawnWeight**: Chance for the fleet to be added on NPCs, can be overwriten in the plugin.
 - **plugin**: The path towards a class that extends from ``SCBaseSkillPlugin``
 
-### Plugin
+### Skill Plugin
 
 The plugin require a class that **extends** the [SCBaseSkillPlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseSkillPlugin.java) class.  
 
