@@ -123,4 +123,31 @@ The CSV has different fields you need to fill out, those are:
 
 ### Plugin
 
+The plugin require a class that **extends** the [SCBaseSkillPlugin](https://github.com/Lukas22041/SecondInCommand/blob/main/src/second_in_command/specs/SCBaseSkillPlugin.java) class.  
+
+A skills plugin functions very similarly to how hullmods do, so if you already made some before, you should feel the process to be rather familiar.  
+Notably, the same as hullmods, **you should not create class-scope variables** in a skills plugin. For more complex combat effects, you may want to delegate towards an **AdvanceableListener**.
+
+The methods available mostly share the same name as those used in **BaseHullmodPlugins**.
+You can find a very simple example skill below. 
+
+```java
+public class ExampleSkill extends SCBaseSkillPlugin {
+    @Override
+    public String getAffectsString() {
+        return "all ships in the fleet";
+    }
+
+    @Override
+    public void addTooltip(SCData data, TooltipMakerAPI tooltip) {
+        tooltip.addPara("Increases all ships combat readiness by 15%%", 0f, Misc.getHighlightColor(), Misc.getHighlightColor())
+    }
+
+    @Override
+    public void applyEffectsBeforeShipCreation(SCData data, MutableShipStatsAPI stats, ShipVariantAPI variant, ShipAPI.HullSize hullSize, String id) {
+        stats.getMaxCombatReadiness().modifyFlat(id, 0.15f);
+    }
+}
+```
+
 ## Adding Unique Officers
