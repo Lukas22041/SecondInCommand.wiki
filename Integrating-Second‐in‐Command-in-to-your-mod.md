@@ -163,5 +163,21 @@ Next up, you want to create the officer and add it to the fleet.
 If you want to keep this mod as an optional dependency, make sure to only do this in a class that is only executed if the mod is loaded. 
 You can this code for checking it: ``Global.getSettings().getModManager().isModEnabled("second_in_command");``
 
+The code below now shows how you can add the officer to a fleet.
 
+```java
+//Create a new Vanilla Person, or use one you already have.
+PersonAPI person = Global.getFactory().createPerson();
+person.setName(new FullName("Test", "Person", FullName.Gender.ANY));
+
+//Create the SiC officer by providing it with the person we created, and giving them the ID of the aptitude they should have.
+SCOfficer execOfficer = new SCOfficer(person, "aptitudeIDHere");
+
+//Get the SiC Data for the playerfleet.
+//If your adding an officer to an opposing fleet, use SCUtils.getFleetData(CampaignFleetAPI_Here);
+SCData data = SCUtils.getPlayerData();
+
+data.addOfficerToFleet(execOfficer); //Adds the officer to the fleet.
+data.setOfficerInEmptySlotIfAvailable(execOfficer); //Automaticly sets them in an empty slot if one is available.
+```java
 
