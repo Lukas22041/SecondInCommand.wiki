@@ -140,7 +140,7 @@ public class ExampleSkill extends SCBaseSkillPlugin {
 
     @Override
     public void addTooltip(SCData data, TooltipMakerAPI tooltip) {
-        tooltip.addPara("Increases all ships combat readiness by 15%%", 0f, Misc.getHighlightColor(), Misc.getHighlightColor())
+        tooltip.addPara("Increases all ships combat readiness by 15%%", 0f, Misc.getHighlightColor(), Misc.getHighlightColor());
     }
 
     @Override
@@ -148,6 +148,11 @@ public class ExampleSkill extends SCBaseSkillPlugin {
         stats.getMaxCombatReadiness().modifyFlat(id, 0.15f);
     }
 }
+
 ```
 
 ## Adding Unique Officers
+
+If you want to create an aptitude that is only available through a unique officer, you have to follow a few steps.  
+First off, you want to give the aptitude a ``spawnWeight`` of ``0`` in the ``SCAptitudes.csv``.  
+In the aptitudes plugin, you also want to return a ``0`` out of the ``getNPCFleetSpawnWeight`` method.  
