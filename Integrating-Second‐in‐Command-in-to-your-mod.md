@@ -151,6 +151,17 @@ public class ExampleSkill extends SCBaseSkillPlugin {
 
 ```
 
+## The SCData class
+
+This class exists for every fleet, both the players and all NPCs have one.  
+It contains all relevant SiC data for that specific fleet in it, which officers are active, and information about the fleet itself.  
+
+Within the Skill Plugin, most methods provide it through the "data" variable.  
+You can however also get it through ``SCUtils.getFleetData()`` or ``SCUtils.getPlayerData``.  
+
+Importantly the class contains variables for determining if a fleet is a player one or an NPC one.  
+It also lets you know which fleet the skill is being executed on.  
+
 ## Adding Unique Officers
 
 If you want to create an aptitude that is only available through a unique officer, you have to follow a few steps.  
