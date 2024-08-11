@@ -24,7 +24,7 @@ New aptitudes should try to stay within the same design concept as the base mod 
 - Aptitudes should avoid being useful for stacking the same stat, use **incompatibility** if it overlaps with another aptitude.
 - Logistical aptitudes should be in the ``Logistical`` Category
 - Colony buffs should be avoided.
-- Permanent Changes should be avoided, or undone on un-assignment.
+- Permanent Changes should be avoided, and un-done on un-assignment if added anyways.
 - Flagship specific skills should be avoided, or kept low in numbers.
 
 ## Adding a new Aptitude
