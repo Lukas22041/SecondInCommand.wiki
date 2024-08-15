@@ -48,7 +48,7 @@ The CSV has different fields you need to fill out, those are:
 
 ### Default Ranks
 
-Every aptitude requires an entry in ``default_ranks.json`` in ``data/world/config/factions``.  
+Every aptitude requires an entry in ``default_ranks.json`` in ``data/world/factions``.  
 Once again you can use the file from the [mod itself as a template](https://github.com/Lukas22041/SecondInCommand/blob/main/data/world/factions/default_ranks.json), asuming you dont already have it in your mod.
 
 The entry has to be under ``posts`` in the file, and the general format is like this:  
