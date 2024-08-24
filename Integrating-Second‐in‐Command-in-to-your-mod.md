@@ -184,12 +184,16 @@ person.setName(new FullName("Test", "Person", FullName.Gender.ANY));
 //Create the SiC officer by providing it with the person we created, and giving them the ID of the aptitude they should have.
 SCOfficer execOfficer = new SCOfficer(person, "aptitudeIDHere");
 
+//In case you are assigning this officer to another fleet than the player, you want to provide them with skills unlocked by default.
+//execOfficer.addSkill("exampleSkillIDHere");
+
 //Get the SiC Data for the playerfleet.
 //If your adding an officer to an opposing fleet, use SCUtils.getFleetData(CampaignFleetAPI_Here);
 SCData data = SCUtils.getPlayerData();
 
 data.addOfficerToFleet(execOfficer); //Adds the officer to the fleet.
 data.setOfficerInEmptySlotIfAvailable(execOfficer); //Automaticly sets them in an empty slot if one is available.
+//data.setOfficerInSlot(0, execOfficer); //If placed on another fleet, set Officer in to a slot 0, 1 or 2.
 ```
 
 ## Debug
