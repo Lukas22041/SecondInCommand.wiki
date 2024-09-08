@@ -26,6 +26,7 @@ New aptitudes should try to stay within the same design concept as the base mod 
 - Colony buffs should be avoided.
 - Permanent Changes should be avoided, and un-done on un-assignment if added anyways.
 - Flagship specific skills should be avoided, or kept low in numbers.
+- Unique XOs should not be stronger than normal ones, instead think of ways on how they could further synergise with the rest of the system.
 
 ## Adding a new Aptitude
 
