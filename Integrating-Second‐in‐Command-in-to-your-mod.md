@@ -28,6 +28,7 @@ New aptitudes should try to stay within the same design concept as the base mod 
 - Flagship specific skills should be avoided, or kept low in numbers.
 - Unique XOs should not be stronger than normal ones, instead think of ways on how they could further synergise with the rest of the system.
 - Unique XOs are prefered over additional basic ones. Multiple mods adding XOs that can be found on any comm directory may become overwhelming for users.
+- An Aptitude should be fun to use with loads of different ships, not just ships from one specific faction. 
 
 ## Adding a new Aptitude
 
